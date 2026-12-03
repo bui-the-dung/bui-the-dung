@@ -18,7 +18,7 @@ I am a second-year Information Systems undergraduate at the University of Engine
 
 - **A Hybrid Exact–Heuristic Solver for the Integrated Passenger and Parcel Transportation Problem**<br>
   **The Dung Bui**, Ha Thu Nguyen. *arXiv preprint arXiv:2611.22043*, 2026.<br>
-  *SOICT 2026 Student Contest (Round 2) — Invited Presenter (Top 7 teams).*<br>
+  *SOICT 2026 Student Contest — Finalist & Competition Session Presenter.*<br>
   *Contribution: Conceptualization, hybrid methodology design, and technical report.*<br>
   [[arXiv](https://arxiv.org/abs/2611.22043)] · [[PDF](https://arxiv.org/pdf/2611.22043)] · [[Code](https://github.com/bui-the-dung/Integrated-Passenger-and-Parcel-Transportation-SOICT-2026)]
 
