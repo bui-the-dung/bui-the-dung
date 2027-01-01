@@ -1,7 +1,7 @@
 # Bùi Thế Dũng (The Dung Bui)
  
 **Information Systems Undergraduate · UET–VNU Hanoi**  
-*SAT Lab @ VNU-UET · SAT/MaxSAT Encodings, Formal Verification, Combinatorial Optimization & Software Systems
+*SAT Lab @ VNU-UET · SAT/MaxSAT Encodings, Formal Verification, Combinatorial Optimization & Software Systems*
  
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=FVmThvgAAAAJ)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.22043-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.22043)
